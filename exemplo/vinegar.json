@@ -1,0 +1,8 @@
+{
+  "base": "apple_cider",
+  "volume_l": 4,
+  "alcohol_pct": 5,
+  "temp_c": 24,
+  "weeks": 6,
+  "flavor": "tarragon"
+}
